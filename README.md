@@ -17,7 +17,7 @@ $$ s=\frac{\rho Av^2C_s}{4m}\times\frac{l^2}{v^2} $$
 
 Rearranging and simplifying thus gives us:
 
-$$ s=\frac{\rho AC_s l^2}{4m} $$
+$$ s=\frac{\rho AC_s}{4m}l^2 $$
 
 This holds an interesting property of cricket ball swings: the sideways displacement of the cricket ball does not directly depend on the forward velocity of the bowled cricket ball. Rather it depends on the distance bowled squared as well as the swing coefficient $C_s$. the swing coefficient itself also depends on:
 Ball speed, Ball orientation, Ball condition, "Turbulence" in the air.
